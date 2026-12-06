@@ -27,8 +27,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap"
         rel="stylesheet" />
     <link href="./styles.css" rel="stylesheet" />
     <title>Document</title>
@@ -121,7 +120,7 @@
                 </span>
             </h1>
         </div>
-      
+
         <svg style="display: none">
             <filter id="container-glass" x="0%" y="0%" width="100%" height="100%">
                 <feTurbulence type="fractalNoise" baseFrequency="0.008 0.008" numOctaves="2" seed="92" result="noise" />
@@ -290,8 +289,8 @@
         </div>
 
         <div class="subline" id="subline">
-            <button class="arrow-pill">
-                Meet the crew
+            <button onclick="scrollToSection('contact')" class="arrow-pill">
+                Entrar em contato
                 <span class="ar">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                         stroke-linecap="round">
@@ -310,23 +309,28 @@
         <div class="team-head">
             <div>
                 <div class="eyebrow">A prática leva á perfeição</div>
-                <h2>+ de 4 anos como <br /><em>Engenheiro de Software</em><br />me deram a expertise <br />e o conhecimento necessário<br /><em>para ententer antes de atender</em>.</h2>
+                <h2>+ de 4 anos como <br /><em>Engenheiro de Software</em><br />me deram a expertise <br />e o
+                    conhecimento necessário<br /><em>para ententer antes de atender</em>.</h2>
             </div>
             <!-- Texto + coruja + botao: um bloco so, com o mascote e o CTA
                  ancorados no mesmo rodape em vez de soltos na linha -->
             <aside class="intro-aside">
                 <div class="intro-text fade-loop" data-fade-loop data-hold="2500" aria-live="polite">
-                    <p class="fade-line">Desenvolvedor <em class="kw">Full Stack</em> com <em class="kw">+ de 4 anos</em>
+                    <p class="fade-line">Desenvolvedor <em class="kw">Full Stack</em> com <em class="kw">+ de 4
+                            anos</em>
                         de experiência em aplicações web e mobile utilizando <em class="kw">React</em>,
                         <em class="kw">Angular</em>, <em class="kw">Node.js</em>, <em class="kw">NestJS</em> e
-                        <em class="kw">TypeScript</em>.</p>
+                        <em class="kw">TypeScript</em>.
+                    </p>
                     <p class="fade-line">Frontend focado em <em class="kw">performance</em>,
                         <em class="kw">acessibilidade</em> e <em class="kw">experiência do usuário</em>, além de
                         <em class="kw">APIs REST</em>, integrações, sistemas escaláveis e bancos
-                        <em class="kw">MySQL</em> e <em class="kw">MongoDB</em>.</p>
+                        <em class="kw">MySQL</em> e <em class="kw">MongoDB</em>.
+                    </p>
                     <p class="fade-line">Vivência em aplicações do <em class="kw">mercado imobiliário</em>,
                         <em class="kw">backoffice</em> administrativo e rastreamento em
-                        <em class="kw">tempo real</em>.</p>
+                        <em class="kw">tempo real</em>.
+                    </p>
                 </div>
 
                 <div class="intro-cta">
@@ -354,46 +358,46 @@
                     </div>
                 </div>
             </aside>
-    <!-- Painel de vidro: abre junto com a bola de vidro da nav (que vira "x"),
+            <!-- Painel de vidro: abre junto com a bola de vidro da nav (que vira "x"),
          ocupa 90% da tela e trava o scroll da pagina enquanto estiver aberto -->
-    <div class="glass-stage" id="glassStage">
-        <div class="glass-stage-panel">
-            <div class="neural-field" id="neuralField">
-                <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
-                <ul class="neural-legend">
-                    <li>React</li>
-                    <li>React Native</li>
-                    <li>Angular</li>
-                    <li>TypeScript</li>
-                    <li>JavaScript</li>
-                    <li>Node.js</li>
-                    <li>NestJs</li>
-                    <li>Docker</li>
-                    <li>MongoDB</li>
-                    <li>MySql</li>
-                    <li>Git</li>
-                    <li>Html&amp;Css</li>
-                    <li>Java</li>
-                    <li>Golang</li>
-                    <li>Supabase</li>
-                    <li>Ionic</li>
-                    <li>Railway</li>
-                </ul>
+            <div class="glass-stage" id="glassStage">
+                <div class="glass-stage-panel">
+                    <div class="neural-field" id="neuralField">
+                        <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+                        <ul class="neural-legend">
+                            <li>React</li>
+                            <li>React Native</li>
+                            <li>Angular</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>Node.js</li>
+                            <li>NestJs</li>
+                            <li>Docker</li>
+                            <li>MongoDB</li>
+                            <li>MySql</li>
+                            <li>Git</li>
+                            <li>Html&amp;Css</li>
+                            <li>Java</li>
+                            <li>Golang</li>
+                            <li>Supabase</li>
+                            <li>Ionic</li>
+                            <li>Railway</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
 
-    <div class="academic-panel academic-top academic-offscreen academic-layer-1"></div>
-    <div class="academic-panel academic-top academic-offscreen academic-layer-2"></div>
-    <div class="academic-panel academic-top academic-offscreen academic-layer-3"></div>
+            <div class="academic-panel academic-top academic-offscreen academic-layer-1"></div>
+            <div class="academic-panel academic-top academic-offscreen academic-layer-2"></div>
+            <div class="academic-panel academic-top academic-offscreen academic-layer-3"></div>
 
-    <div class="academic-panel academic-bottom academic-offscreen academic-layer-1"></div>
-    <div class="academic-panel academic-bottom academic-offscreen academic-layer-2"></div>
-    <div class="academic-panel academic-bottom academic-offscreen academic-layer-3"></div>
+            <div class="academic-panel academic-bottom academic-offscreen academic-layer-1"></div>
+            <div class="academic-panel academic-bottom academic-offscreen academic-layer-2"></div>
+            <div class="academic-panel academic-bottom academic-offscreen academic-layer-3"></div>
 
-    <script>
-      
-    </script>
+            <script>
+
+            </script>
 
         </div>
 
@@ -414,8 +418,8 @@
                         </linearGradient>
                         <mask id="spotPillMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
                             <rect width="100%" height="100%" fill="#fff" />
-                            <text class="spot-pill-cut" x="50%" y="50%" text-anchor="middle"
-                                dominant-baseline="central" fill="#000">Experiência</text>
+                            <text class="spot-pill-cut" x="50%" y="50%" text-anchor="middle" dominant-baseline="central"
+                                fill="#000">Experiência</text>
                         </mask>
                     </defs>
                     <rect class="spot-pill-fill" width="100%" height="100%" fill="url(#spotPillGrad)"
@@ -857,20 +861,27 @@
                 style="--size:4.483729089957669rem; --distance:6.694990159737968rem; --position:85.18653067611996%; --time:3.853464618936131s; --delay:-3.567391861686692s;">
             </div>
         </div>
-        <div class="content">
+        <div id="contact" class="content">
             <div>
-                <div><b>Eldew</b><a href="#">Secuce</a><a href="#">Drupand</a><a href="#">Oceash</a><a
-                        href="#">Ugefe</a><a href="#">Babed</a></div>
-                <div><b>Spotha</b><a href="#">Miskasa</a><a href="#">Agithe</a><a href="#">Scesha</a><a
-                        href="#">Lulle</a></div>
-                <div><b>Chashakib</b><a href="#">Chogauw</a><a href="#">Phachuled</a><a href="#">Tiebeft</a><a
-                        href="#">Ocid</a><a href="#">Izom</a><a href="#">Ort</a></div>
-                <div><b>Athod</b><a href="#">Pamuz</a><a href="#">Vapert</a><a href="#">Neesk</a><a
-                        href="#">Omemanen</a></div>
+                <div>
+                    <b>Brasília - DF</b>
+                </div>
+                <div>
+                    <b>61 99527-2550</b>
+                </div>
+                <div>
+                    <b>luis.hdsg@gmail.com</b>
+                </div>
+                <div>
+                    <b><a href="https://github.com/luishdsg" target="_blank">Github</a></b>
+                </div>
+                <div>
+                    <b><a href="https://www.linkedin.com/in/luis-henrique-gome/" target="_blank">Linkedin</a></b>
+                </div>
             </div>
             <div><a class="image" href="https://codepen.io/z-" target="_blank"
                     style="background-image: url(&quot;https://s3-us-west-2.amazonaws.com/s.cdpn.io/199011/happy.svg&quot;)"></a>
-                <p>©2019 Not Really</p>
+                <p>©2026 Made with a 🥔</p>
             </div>
         </div>
     </div>
@@ -891,8 +902,8 @@
          componente da pagina contra a borda esquerda (ver o arquivo). -->
     <div class="exp-backdrop" id="expBackdrop" aria-hidden="true"></div>
 
-    <aside class="exp-panel" id="expPanel" role="dialog" aria-modal="true" aria-labelledby="expTitle"
-        aria-hidden="true" data-lenis-prevent>
+    <aside class="exp-panel" id="expPanel" role="dialog" aria-modal="true" aria-labelledby="expTitle" aria-hidden="true"
+        data-lenis-prevent>
         <div class="exp-plate" aria-hidden="true"></div>
 
         <button type="button" class="exp-close" id="expClose" aria-label="Fechar experiências">
@@ -903,7 +914,8 @@
             <div class="exp-head">
                 <h2 class="exp-title" id="expTitle">
                     <span class="exp-title-mark" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="7"
+                            stroke-linecap="round">
                             <line x1="32" y1="6" x2="32" y2="58" />
                             <line x1="6" y1="32" x2="58" y2="32" />
                             <line x1="13.6" y1="13.6" x2="50.4" y2="50.4" />
@@ -925,256 +937,375 @@
             <div class="exp-carousel" id="expCarousel">
                 <nav class="exp-dots" id="expDots" aria-label="Navegar pelas experiências"></nav>
                 <div class="exp-stage" id="expStage">
-            <ol class="exp-timeline">
-                <!-- 1a sessao: bento no estilo Apple. Tiles arredondados, proximos,
+                    <ol class="exp-timeline">
+                        <!-- 1a sessao: bento no estilo Apple. Tiles arredondados, proximos,
                      com sombra suave; o tile escuro traz o logo da My eshop. -->
-                <li class="exp-item exp-item--bento">
-                    <div class="exp-bento">
-                        <div class="exp-tile exp-tile--brand">
-                            <img src="./assets/myeshop-logo.svg" alt="Logo da My eshop" width="225" height="60" />
-                            <span class="exp-tile-tagline">Inovação em e-commerce</span>
-                        </div>
-                        <div class="exp-tile exp-tile--role">
-                            <div class="exp-when">02/2020 — 02/2021</div>
-                            <h3>Frontend Developer Jr</h3>
-                            <div class="exp-where">My eshop · Brasília, DF</div>
-                            <p>Agência de digital commerce que implementa e opera lojas em VTEX e Shopify
-                                para mais de 110 marcas.</p>
-                            <ul class="exp-tags">
-                                <li>React</li><li>Redux</li><li>Styled Components</li><li>Webpack</li><li>Babel</li>
-                            </ul>
-                        </div>
-                        <div class="exp-tile exp-tile--feat">
-                            <span class="exp-tile-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></svg>
-                            </span>
-                            <strong>React + SSR</strong>
-                            <span>Lojas renderizadas no servidor: indexação e primeiro carregamento rápidos.</span>
-                        </div>
-                        <div class="exp-tile exp-tile--feat">
-                            <span class="exp-tile-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg>
-                            </span>
-                            <strong>Redux</strong>
-                            <span>Carrinho, catálogo e sessão em um único fluxo previsível.</span>
-                        </div>
-                        <div class="exp-tile exp-tile--feat">
-                            <span class="exp-tile-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 1 1 16 0"/><path d="m12 15 4-5"/><circle cx="12" cy="15" r="1.4" fill="currentColor"/></svg>
-                            </span>
-                            <strong>Performance</strong>
-                            <span>Lazy loading e code splitting por rota.</span>
-                        </div>
-                        <div class="exp-tile exp-tile--feat">
-                            <span class="exp-tile-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h2"/><path d="M10 17h10"/><circle cx="8" cy="17" r="2"/></svg>
-                            </span>
-                            <strong>Webpack &amp; Babel</strong>
-                            <span>Tree shaking, cache e builds menores.</span>
-                        </div>
-                    </div>
-                </li>
-                <!-- 2a sessao: a esquerda um deck de tres "dados" (nome, data e funcao;
+                        <li class="exp-item exp-item--bento">
+                            <div class="exp-bento">
+                                <div class="exp-tile exp-tile--brand">
+                                    <img src="./assets/myeshop-logo.svg" alt="Logo da My eshop" width="225"
+                                        height="60" />
+                                    <span class="exp-tile-tagline">Inovação em e-commerce</span>
+                                </div>
+                                <div class="exp-tile exp-tile--role">
+                                    <div class="exp-when">02/2020 — 02/2021</div>
+                                    <h3>Frontend Developer Jr</h3>
+                                    <div class="exp-where">My eshop · Brasília, DF</div>
+                                    <p>Agência de digital commerce que implementa e opera lojas em VTEX e Shopify
+                                        para mais de 110 marcas.</p>
+                                    <ul class="exp-tags">
+                                        <li>React</li>
+                                        <li>Redux</li>
+                                        <li>Styled Components</li>
+                                        <li>Webpack</li>
+                                        <li>Babel</li>
+                                    </ul>
+                                </div>
+                                <div class="exp-tile exp-tile--feat">
+                                    <span class="exp-tile-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="m8 7-5 5 5 5" />
+                                            <path d="m16 7 5 5-5 5" />
+                                            <path d="m14 4-4 16" />
+                                        </svg>
+                                    </span>
+                                    <strong>React + SSR</strong>
+                                    <span>Lojas renderizadas no servidor: indexação e primeiro carregamento
+                                        rápidos.</span>
+                                </div>
+                                <div class="exp-tile exp-tile--feat">
+                                    <span class="exp-tile-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+                                            <path d="m3 13 9 5 9-5" />
+                                            <path d="m3 17.5 9 5 9-5" />
+                                        </svg>
+                                    </span>
+                                    <strong>Redux</strong>
+                                    <span>Carrinho, catálogo e sessão em um único fluxo previsível.</span>
+                                </div>
+                                <div class="exp-tile exp-tile--feat">
+                                    <span class="exp-tile-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 15a8 8 0 1 1 16 0" />
+                                            <path d="m12 15 4-5" />
+                                            <circle cx="12" cy="15" r="1.4" fill="currentColor" />
+                                        </svg>
+                                    </span>
+                                    <strong>Performance</strong>
+                                    <span>Lazy loading e code splitting por rota.</span>
+                                </div>
+                                <div class="exp-tile exp-tile--feat">
+                                    <span class="exp-tile-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 7h10" />
+                                            <path d="M18 7h2" />
+                                            <circle cx="16" cy="7" r="2" />
+                                            <path d="M4 17h2" />
+                                            <path d="M10 17h10" />
+                                            <circle cx="8" cy="17" r="2" />
+                                        </svg>
+                                    </span>
+                                    <strong>Webpack &amp; Babel</strong>
+                                    <span>Tree shaking, cache e builds menores.</span>
+                                </div>
+                            </div>
+                        </li>
+                        <!-- 2a sessao: a esquerda um deck de tres "dados" (nome, data e funcao;
                      descricao; ferramentas) que troca sozinho a cada 4 s com fade e arrasto
                      para a direita; a direita a marca da TGT Digital numa forma de gelatina
                      (ovo aberto) que se mexe devagar. Logica em scripts/exp-carousel.js. -->
-                <li class="exp-item exp-item--split">
-                    <div class="exp-deck" aria-roledescription="carrossel" aria-label="Informações da TGT Digital">
-                        <div class="exp-deck-track">
-                            <article class="exp-deck-slide" aria-label="Nome, data e função">
-                                <span class="exp-deck-kicker">Empresa · Período · Função</span>
-                                <h3>TGT Digital S/A</h3>
-                                <div class="exp-when">06/2021 — 06/2023</div>
-                                <div class="exp-where">Full Stack Developer Jr</div>
-                            </article>
-                            <article class="exp-deck-slide" aria-label="Descrição">
-                                <span class="exp-deck-kicker">Descrição</span>
-                                <p>Empresa de Brasília dona da MUST Blockchain, a primeira blockchain nativa do
-                                    Brasil. Atuei de ponta a ponta no produto web: telas em Angular, CRUDs,
-                                    APIs e integrações com banco de dados, com foco em performance e
-                                    acessibilidade.</p>
-                            </article>
-                            <article class="exp-deck-slide" aria-label="Ferramentas e tecnologias">
-                                <span class="exp-deck-kicker">Ferramentas &amp; tecnologias</span>
-                                <ul class="exp-tags">
-                                    <li>Angular</li><li>Node.js</li><li>NestJS</li><li>MongoDB</li><li>Jest</li><li>Git</li>
-                                </ul>
-                            </article>
-                        </div>
-                        <div class="exp-deck-nav" aria-label="Partes"></div>
-                    </div>
-                    <div class="exp-gel" aria-hidden="true">
-                        <div class="exp-gel-shape">
-                            <img src="./assets/tgt-mark.png" alt="" width="720" height="480" />
-                        </div>
-                    </div>
-                </li>
-                <!-- 3a sessao: cena isometrica em CSS 3D. O bloco principal (.exp-cube--main)
+                        <li class="exp-item exp-item--split">
+                            <div class="exp-deck" aria-roledescription="carrossel"
+                                aria-label="Informações da TGT Digital">
+                                <div class="exp-deck-track">
+                                    <article class="exp-deck-slide" aria-label="Nome, data e função">
+                                        <span class="exp-deck-kicker">Empresa · Período · Função</span>
+                                        <h3>TGT Digital S/A</h3>
+                                        <div class="exp-when">06/2021 — 06/2023</div>
+                                        <div class="exp-where">Full Stack Developer Jr</div>
+                                    </article>
+                                    <article class="exp-deck-slide" aria-label="Descrição">
+                                        <span class="exp-deck-kicker">Descrição</span>
+                                        <p>Empresa de Brasília dona da MUST Blockchain, a primeira blockchain nativa do
+                                            Brasil. Atuei de ponta a ponta no produto web: telas em Angular, CRUDs,
+                                            APIs e integrações com banco de dados, com foco em performance e
+                                            acessibilidade.</p>
+                                    </article>
+                                    <article class="exp-deck-slide" aria-label="Ferramentas e tecnologias">
+                                        <span class="exp-deck-kicker">Ferramentas &amp; tecnologias</span>
+                                        <ul class="exp-tags">
+                                            <li>Angular</li>
+                                            <li>Node.js</li>
+                                            <li>NestJS</li>
+                                            <li>MongoDB</li>
+                                            <li>Jest</li>
+                                            <li>Git</li>
+                                        </ul>
+                                    </article>
+                                </div>
+                                <div class="exp-deck-nav" aria-label="Partes"></div>
+                            </div>
+                            <div class="exp-gel" aria-hidden="true">
+                                <div class="exp-gel-shape">
+                                    <img src="./assets/tgt-mark.png" alt="" width="720" height="480" />
+                                </div>
+                            </div>
+                        </li>
+                        <!-- 3a sessao: cena isometrica em CSS 3D. O bloco principal (.exp-cube--main)
                      mostra a informacao na face de cima; seis cubos menores ao redor trazem
                      o resto, cada um com uma etiqueta em pe. Ao entrar na sessao, todos sobem
                      do chao com mola (scripts/exp-carousel.js) e ficam flutuando de leve. -->
-                <li class="exp-item exp-item--iso">
-                    <div class="exp-iso" aria-label="Mocar, Backend Developer Pleno, 10/2024 a 12/2025">
-                        <div class="exp-iso-world">
-                            <!-- bloco central: clique vira o bloco (rotacao em X) e a face de baixo,
+                        <li class="exp-item exp-item--iso">
+                            <div class="exp-iso" aria-label="Mocar, Backend Developer Pleno, 10/2024 a 12/2025">
+                                <div class="exp-iso-world">
+                                    <!-- bloco central: clique vira o bloco (rotacao em X) e a face de baixo,
                                  com a descricao, passa para cima. A sombra fica fora do corpo que gira. -->
-                            <div class="exp-cube exp-cube--main" style="--x:-190px; --y:-120px; --w:380px; --d:240px; --h:58px;"
-                                role="button" tabindex="0" aria-pressed="false" aria-label="Ver descrição da experiência na Mocar">
-                                <span class="exp-cube-shadow"></span>
-                                <div class="exp-cube-body">
-                                    <span class="exp-cube-face exp-cube-back"></span>
-                                    <span class="exp-cube-face exp-cube-left"></span>
-                                    <span class="exp-cube-face exp-cube-front"></span>
-                                    <div class="exp-cube-face exp-cube-bottom">
-                                        <span class="exp-deck-kicker">Descrição</span>
-                                        <p>Plataforma de rastreamento veicular em tempo real. No backend, construí
-                                            as APIs REST em NestJS e Node.js que recebem a posição dos veículos,
-                                            disparam push notifications e e-mails, tratam datas, horários e fusos no
-                                            MySQL e mantêm os serviços estáveis e rápidos em Docker.</p>
-                                        <span class="exp-iso-hint exp-iso-hint--back">toque para voltar</span>
+                                    <div class="exp-cube exp-cube--main"
+                                        style="--x:-190px; --y:-120px; --w:380px; --d:240px; --h:58px;" role="button"
+                                        tabindex="0" aria-pressed="false"
+                                        aria-label="Ver descrição da experiência na Mocar">
+                                        <span class="exp-cube-shadow"></span>
+                                        <div class="exp-cube-body">
+                                            <span class="exp-cube-face exp-cube-back"></span>
+                                            <span class="exp-cube-face exp-cube-left"></span>
+                                            <span class="exp-cube-face exp-cube-front"></span>
+                                            <div class="exp-cube-face exp-cube-bottom">
+                                                <span class="exp-deck-kicker">Descrição</span>
+                                                <p>Plataforma de rastreamento veicular em tempo real. No backend,
+                                                    construí
+                                                    as APIs REST em NestJS e Node.js que recebem a posição dos veículos,
+                                                    disparam push notifications e e-mails, tratam datas, horários e
+                                                    fusos no
+                                                    MySQL e mantêm os serviços estáveis e rápidos em Docker.</p>
+                                                <span class="exp-iso-hint exp-iso-hint--back">toque para voltar</span>
+                                            </div>
+                                            <div class="exp-cube-face exp-cube-top">
+                                                <span class="exp-iso-hint">toque para ver a descrição</span>
+                                                <span class="exp-iso-pin" aria-hidden="true"><svg viewBox="0 0 24 24"
+                                                        fill="none" stroke="currentColor" stroke-width="1.9"
+                                                        stroke-linecap="round" stroke-linejoin="round">
+                                                        <path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11Z" />
+                                                        <circle cx="12" cy="10" r="2.2" />
+                                                    </svg></span>
+                                                <div class="exp-when">10/2024 — 12/2025</div>
+                                                <div class="exp-iso-brand">Mocar</div>
+                                                <h3>Backend Developer Pleno</h3>
+                                                <div class="exp-where">Rastreamento veicular · Brasília, DF</div>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <div class="exp-cube-face exp-cube-top">
-                                        <span class="exp-iso-hint">toque para ver a descrição</span>
-                                        <span class="exp-iso-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg></span>
-                                        <div class="exp-when">10/2024 — 12/2025</div>
-                                        <div class="exp-iso-brand">Mocar</div>
-                                        <h3>Backend Developer Pleno</h3>
-                                        <div class="exp-where">Rastreamento veicular · Brasília, DF</div>
+                                    <div class="exp-cube exp-cube--small "
+                                        style="--x:-300px; --y:-230px; --w:96px; --d:96px; --h:96px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <path d="m8 7-5 5 5 5" />
+                                                <path d="m16 7 5 5-5 5" />
+                                                <path d="m14 4-4 16" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">APIs REST <small>NestJS · Node.js</small></span>
+                                    </div>
+                                    <div class="exp-cube exp-cube--small "
+                                        style="--x:110px; --y:-320px; --w:88px; --d:88px; --h:88px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11Z" />
+                                                <circle cx="12" cy="10" r="2.2" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">Rastreamento <small>veículos em tempo
+                                                real</small></span>
+                                    </div>
+                                    <div class="exp-cube exp-cube--small "
+                                        style="--x:270px; --y:-160px; --w:104px; --d:104px; --h:104px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z" />
+                                                <path d="M10 20a2 2 0 0 0 4 0" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">Push &amp; e-mails <small>Firebase</small></span>
+                                    </div>
+                                    <div class="exp-cube exp-cube--small "
+                                        style="--x:-350px; --y:75px; --w:92px; --d:92px; --h:92px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="12" cy="12" r="8.5" />
+                                                <path d="M12 7.5V12l3 2" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">Datas e fusos <small>MySQL</small></span>
+                                    </div>
+                                    <div class="exp-cube exp-cube--small "
+                                        style="--x:250px; --y:140px; --w:84px; --d:84px; --h:84px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="12" cy="12" r="3" />
+                                                <path
+                                                    d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 0 0-2.1-1.2L14 3h-4l-.5 2.7a7 7 0 0 0-2.1 1.2l-2.3-1-2 3.4 2 1.5A7 7 0 0 0 5 12c0 .4 0 .8.1 1.2l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 2.1 1.2L10 21h4l.5-2.7a7 7 0 0 0 2.1-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2Z" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">Serviços backend <small>manutenção e
+                                                otimização</small></span>
+                                    </div>
+                                    <div class="exp-cube exp-cube--small exp-cube--stack"
+                                        style="--x:-60px; --y:210px; --w:110px; --d:110px; --h:70px;">
+                                        <span class="exp-cube-shadow"></span>
+                                        <span class="exp-cube-face exp-cube-left"></span>
+                                        <span class="exp-cube-face exp-cube-front"></span>
+                                        <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <rect x="6" y="6" width="12" height="12" rx="2" />
+                                                <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
+                                                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                                            </svg></span>
+                                        <span class="exp-cube-label">NestJS · Node.js · MySQL <small>Firebase · Docker ·
+                                                REST</small></span>
                                     </div>
                                 </div>
                             </div>
-                            <div class="exp-cube exp-cube--small " style="--x:-300px; --y:-230px; --w:96px; --d:96px; --h:96px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></svg></span>
-                                <span class="exp-cube-label">APIs REST <small>NestJS · Node.js</small></span>
-                            </div>
-                            <div class="exp-cube exp-cube--small " style="--x:110px; --y:-320px; --w:88px; --d:88px; --h:88px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg></span>
-                                <span class="exp-cube-label">Rastreamento <small>veículos em tempo real</small></span>
-                            </div>
-                            <div class="exp-cube exp-cube--small " style="--x:270px; --y:-160px; --w:104px; --d:104px; --h:104px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>
-                                <span class="exp-cube-label">Push &amp; e-mails <small>Firebase</small></span>
-                            </div>
-                            <div class="exp-cube exp-cube--small " style="--x:-350px; --y:75px; --w:92px; --d:92px; --h:92px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
-                                <span class="exp-cube-label">Datas e fusos <small>MySQL</small></span>
-                            </div>
-                            <div class="exp-cube exp-cube--small " style="--x:250px; --y:140px; --w:84px; --d:84px; --h:84px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 0 0-2.1-1.2L14 3h-4l-.5 2.7a7 7 0 0 0-2.1 1.2l-2.3-1-2 3.4 2 1.5A7 7 0 0 0 5 12c0 .4 0 .8.1 1.2l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 2.1 1.2L10 21h4l.5-2.7a7 7 0 0 0 2.1-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2Z"/></svg></span>
-                                <span class="exp-cube-label">Serviços backend <small>manutenção e otimização</small></span>
-                            </div>
-                            <div class="exp-cube exp-cube--small exp-cube--stack" style="--x:-60px; --y:210px; --w:110px; --d:110px; --h:70px;">
-                                <span class="exp-cube-shadow"></span>
-                                <span class="exp-cube-face exp-cube-left"></span>
-                                <span class="exp-cube-face exp-cube-front"></span>
-                                <span class="exp-cube-face exp-cube-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
-                                <span class="exp-cube-label">NestJS · Node.js · MySQL <small>Firebase · Docker · REST</small></span>
-                            </div>
-                        </div>
-                    </div>
-                </li>
-                <!-- 4a sessao: poster vintage. Fundo azul morto com granulado (SVG de ruido),
+                        </li>
+                        <!-- 4a sessao: poster vintage. Fundo azul morto com granulado (SVG de ruido),
                      fonte arredondada (Fredoka) e informacoes em adesivos pasteis levemente
                      tortos; carimbo circular girando no canto. -->
-                <li class="exp-item exp-item--retro">
-                    <div class="exp-retro">
-                        <div class="exp-retro-grain" aria-hidden="true"></div>
-                        <div class="exp-retro-head">
-                            <div class="exp-when exp-retro-anim">06/2023 — 10/2024</div>
-                            <div class="exp-retro-tagline exp-retro-anim">abrindo novas portas</div>
-                            <div class="exp-retro-brand exp-retro-anim">imoveistock</div>
-                            <h3 class="exp-retro-anim">Full Stack Developer Pleno</h3>
-                            <div class="exp-where exp-retro-anim">Imobiliária digital · venda e aluguel de imóveis</div>
-                            <div class="exp-retro-stamp exp-retro-anim" aria-hidden="true">
-                                <svg viewBox="0 0 120 120">
-                                    <defs>
-                                        <path id="expStampArc" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" />
-                                    </defs>
-                                    <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5" />
-                                    <circle cx="60" cy="60" r="26" fill="none" stroke="currentColor" stroke-width="2" />
-                                    <text font-size="12.5" font-weight="600" letter-spacing="2.2" fill="currentColor">
-                                        <textPath href="#expStampArc">FULL STACK · 2023 — 2024 · IMÓVEIS ·</textPath>
-                                    </text>
-                                    <path d="M60 46l12 10v16H48V56l12-10Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
-                                </svg>
+                        <li class="exp-item exp-item--retro">
+                            <div class="exp-retro">
+                                <div class="exp-retro-grain" aria-hidden="true"></div>
+                                <div class="exp-retro-head">
+                                    <div class="exp-when exp-retro-anim">06/2023 — 10/2024</div>
+                                    <div class="exp-retro-tagline exp-retro-anim">abrindo novas portas</div>
+                                    <div class="exp-retro-brand exp-retro-anim">imoveistock</div>
+                                    <h3 class="exp-retro-anim">Full Stack Developer Pleno</h3>
+                                    <div class="exp-where exp-retro-anim">Imobiliária digital · venda e aluguel de
+                                        imóveis</div>
+                                    <div class="exp-retro-stamp exp-retro-anim" aria-hidden="true">
+                                        <svg viewBox="0 0 120 120">
+                                            <defs>
+                                                <path id="expStampArc"
+                                                    d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" />
+                                            </defs>
+                                            <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor"
+                                                stroke-width="2" stroke-dasharray="3 5" />
+                                            <circle cx="60" cy="60" r="26" fill="none" stroke="currentColor"
+                                                stroke-width="2" />
+                                            <text font-size="12.5" font-weight="600" letter-spacing="2.2"
+                                                fill="currentColor">
+                                                <textPath href="#expStampArc">FULL STACK · 2023 — 2024 · IMÓVEIS ·
+                                                </textPath>
+                                            </text>
+                                            <path d="M60 46l12 10v16H48V56l12-10Z" fill="none" stroke="currentColor"
+                                                stroke-width="2.2" stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <ul class="exp-retro-stickers">
+                                    <li class="exp-retro-sticker exp-retro-anim is-pink">Plataforma de venda e aluguel
+                                        de imóveis</li>
+                                    <li class="exp-retro-sticker exp-retro-anim is-mint">Sistema interno de backoffice
+                                        administrativo</li>
+                                    <li class="exp-retro-sticker exp-retro-anim is-butter">Integração entre a plataforma
+                                        web e os apps mobile</li>
+                                    <li class="exp-retro-sticker exp-retro-anim is-lavender">Funcionalidades em Angular
+                                        e NestJS</li>
+                                    <li class="exp-retro-sticker exp-retro-anim is-peach">Banco de dados e serviços em
+                                        nuvem</li>
+                                </ul>
+                                <ul class="exp-tags exp-retro-tags">
+                                    <li class="exp-retro-anim">Angular</li>
+                                    <li class="exp-retro-anim">NestJS</li>
+                                    <li class="exp-retro-anim">MySQL</li>
+                                    <li class="exp-retro-anim">AWS</li>
+                                    <li class="exp-retro-anim">React Native</li>
+                                    <li class="exp-retro-anim">Firebase</li>
+                                </ul>
                             </div>
-                        </div>
-                        <ul class="exp-retro-stickers">
-                            <li class="exp-retro-sticker exp-retro-anim is-pink">Plataforma de venda e aluguel de imóveis</li>
-                            <li class="exp-retro-sticker exp-retro-anim is-mint">Sistema interno de backoffice administrativo</li>
-                            <li class="exp-retro-sticker exp-retro-anim is-butter">Integração entre a plataforma web e os apps mobile</li>
-                            <li class="exp-retro-sticker exp-retro-anim is-lavender">Funcionalidades em Angular e NestJS</li>
-                            <li class="exp-retro-sticker exp-retro-anim is-peach">Banco de dados e serviços em nuvem</li>
-                        </ul>
-                        <ul class="exp-tags exp-retro-tags">
-                            <li class="exp-retro-anim">Angular</li><li class="exp-retro-anim">NestJS</li><li class="exp-retro-anim">MySQL</li><li class="exp-retro-anim">AWS</li><li class="exp-retro-anim">React Native</li><li class="exp-retro-anim">Firebase</li>
-                        </ul>
-                    </div>
-                </li>
-                <!-- 5a sessao: mosaico de quadrados colados (gap minimo). Cada quadrado traz
+                        </li>
+                        <!-- 5a sessao: mosaico de quadrados colados (gap minimo). Cada quadrado traz
                      uma informacao e entra de um lado diferente (data-from), deslizando ate
                      o lugar; a animacao e do scripts/exp-carousel.js. -->
-                <li class="exp-item exp-item--mosaic">
-                    <div class="exp-mosaic">
-                        <div class="exp-sq exp-sq--logo" data-from="left">
-                            <img src="./assets/brl-on-dark.svg" alt="Logo da BRL Educação" width="902" height="316" />
-                        </div>
-                        <div class="exp-sq exp-sq--role" data-from="top">
-                            <span class="exp-sq-kicker">Empresa · Cargo</span>
-                            <div class="exp-sq-brand">BRL Educação</div>
-                            <h3>Desenvolvedor Full Stack Pleno</h3>
-                            <div class="exp-where">Escola de negócios para empresários · SaaS interno multi-tenant</div>
-                        </div>
-                        <div class="exp-sq exp-sq--when" data-from="right">
-                            <span class="exp-sq-kicker">Período</span>
-                            <span class="exp-sq-year">2026</span>
-                            <div class="exp-when">Setembro — atual</div>
-                            <div class="exp-sq-place">Brasília, DF</div>
-                        </div>
-                        <div class="exp-sq exp-sq--a" data-from="bottom">
-                            <span class="exp-sq-kicker">Full Stack</span>
-                            <p>SaaS multi-tenant em React e TypeScript: hooks, data fetching e estados de
-                                carregamento e erro.</p>
-                        </div>
-                        <div class="exp-sq exp-sq--b" data-from="left">
-                            <span class="exp-sq-kicker">Dados &amp; backend</span>
-                            <p>PostgreSQL e Supabase: modelagem, migrations versionadas, RLS, Auth e queries
-                                otimizadas. Edge Functions em Deno.</p>
-                        </div>
-                        <div class="exp-sq exp-sq--c" data-from="top">
-                            <span class="exp-sq-kicker">Integrações</span>
-                            <p>APIs REST e webhooks: WhatsApp, Clicksign e Google Workspace. Automações em
-                                Python e Apps Script para documentos.</p>
-                        </div>
-                        <div class="exp-sq exp-sq--d" data-from="right">
-                            <span class="exp-sq-kicker">DevOps &amp; segurança</span>
-                            <p>CI/CD com GitHub Actions e Netlify, Sentry e logs estruturados. Plane, LGPD,
-                                Claude Code e Cursor.</p>
-                        </div>
-                        <div class="exp-sq exp-sq--stack" data-from="bottom">
-                            <span class="exp-sq-kicker">Tecnologias</span>
-                            <ul class="exp-sq-techs">
-                                <li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Supabase</li><li>Deno</li><li>Python</li><li>Google Apps Script</li><li>GitHub Actions</li><li>Netlify</li><li>Sentry</li><li>WhatsApp APIs</li><li>Clicksign</li><li>Google Workspace</li><li>Claude Code</li><li>Cursor</li>
-                            </ul>
-                        </div>
-                    </div>
-                </li>
-            </ol>
+                        <li class="exp-item exp-item--mosaic">
+                            <div class="exp-mosaic">
+                                <div class="exp-sq exp-sq--logo" data-from="left">
+                                    <img src="./assets/brl-on-dark.svg" alt="Logo da BRL Educação" width="902"
+                                        height="316" />
+                                </div>
+                                <div class="exp-sq exp-sq--role" data-from="top">
+                                    <span class="exp-sq-kicker">Empresa · Cargo</span>
+                                    <div class="exp-sq-brand">BRL Educação</div>
+                                    <h3>Desenvolvedor Full Stack Pleno</h3>
+                                    <div class="exp-where">Escola de negócios para empresários · SaaS interno
+                                        multi-tenant</div>
+                                </div>
+                                <div class="exp-sq exp-sq--when" data-from="right">
+                                    <span class="exp-sq-kicker">Período</span>
+                                    <span class="exp-sq-year">2026</span>
+                                    <div class="exp-when">Setembro — atual</div>
+                                    <div class="exp-sq-place">Brasília, DF</div>
+                                </div>
+                                <div class="exp-sq exp-sq--a" data-from="bottom">
+                                    <span class="exp-sq-kicker">Full Stack</span>
+                                    <p>SaaS multi-tenant em React e TypeScript: hooks, data fetching e estados de
+                                        carregamento e erro.</p>
+                                </div>
+                                <div class="exp-sq exp-sq--b" data-from="left">
+                                    <span class="exp-sq-kicker">Dados &amp; backend</span>
+                                    <p>PostgreSQL e Supabase: modelagem, migrations versionadas, RLS, Auth e queries
+                                        otimizadas. Edge Functions em Deno.</p>
+                                </div>
+                                <div class="exp-sq exp-sq--c" data-from="top">
+                                    <span class="exp-sq-kicker">Integrações</span>
+                                    <p>APIs REST e webhooks: WhatsApp, Clicksign e Google Workspace. Automações em
+                                        Python e Apps Script para documentos.</p>
+                                </div>
+                                <div class="exp-sq exp-sq--d" data-from="right">
+                                    <span class="exp-sq-kicker">DevOps &amp; segurança</span>
+                                    <p>CI/CD com GitHub Actions e Netlify, Sentry e logs estruturados. Plane, LGPD,
+                                        Claude Code e Cursor.</p>
+                                </div>
+                                <div class="exp-sq exp-sq--stack" data-from="bottom">
+                                    <span class="exp-sq-kicker">Tecnologias</span>
+                                    <ul class="exp-sq-techs">
+                                        <li>React</li>
+                                        <li>TypeScript</li>
+                                        <li>PostgreSQL</li>
+                                        <li>Supabase</li>
+                                        <li>Deno</li>
+                                        <li>Python</li>
+                                        <li>Google Apps Script</li>
+                                        <li>GitHub Actions</li>
+                                        <li>Netlify</li>
+                                        <li>Sentry</li>
+                                        <li>WhatsApp APIs</li>
+                                        <li>Clicksign</li>
+                                        <li>Google Workspace</li>
+                                        <li>Claude Code</li>
+                                        <li>Cursor</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
                     <div class="exp-counter" aria-hidden="true">
                         <span class="exp-counter-now">01</span>
                         <span class="exp-counter-sep"></span>
@@ -1208,8 +1339,21 @@
             <ul class="orb-meta orb-line">
                 <li><a href="https://luish.vercel.app" target="_blank" rel="noopener">luish.vercel.app</a></li>
                 <li><a href="https://github.com/luishdsg" target="_blank" rel="noopener">github/luishdsg</a></li>
-                <li><a href="https://linkedin.com/in/luis-henrique-gome" target="_blank" rel="noopener">linkedin.com/in/luis-henrique-gome</a></li>
+                <li><a href="https://linkedin.com/in/luis-henrique-gome" target="_blank"
+                        rel="noopener">linkedin.com/in/luis-henrique-gome</a></li>
             </ul>
+            <div class="orb-line download-cv">
+                <a href="" class="button-cv">
+                    <ul>
+                        <li>&#68;ownload</li>
+                        <li>&#68;ownloading</li>
+                        <li>Open File</li>
+                    </ul>
+                    <div>
+                        <svg viewBox="0 0 24 24"></svg>
+                    </div>
+                </a>
+            </div>
             <hr class="orb-rule orb-line" />
             <span class="orb-eyebrow orb-line">Formação Acadêmica</span>
             <div class="orb-edu orb-line">
@@ -1222,7 +1366,8 @@
 
     <svg style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
         <filter id="orb-wobble" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
-            <feTurbulence id="orbTurb" type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="1" seed="7" result="noise" />
+            <feTurbulence id="orbTurb" type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="1" seed="7"
+                result="noise" />
             <feDisplacementMap in="SourceGraphic" in2="noise" scale="46" xChannelSelector="R" yChannelSelector="G" />
         </filter>
     </svg>
