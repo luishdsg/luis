@@ -1108,12 +1108,6 @@ body.modal-open {
     transform: rotate(45deg);
 }
 
-.subline-text {
-    margin-top: 22px;
-    font-size: 13px;
-    color: var(--mute);
-    letter-spacing: 0.06em;
-}
 
 /* ============ section 2: TEAM GRID ============ */
 .team-section {
@@ -1848,7 +1842,7 @@ body.modal-open {
 
 body .footer {
     z-index: 1;
-    --footer-background: #ffb180;
+    --footer-background: var(--orange-3);
     display: grid;
     position: relative;
     grid-area: footer;
@@ -2231,19 +2225,14 @@ body .footer .content>div .image {
 }
 
 .button-cv {
-  --background: #275efe;
-  --rectangle: #184fee;
-  --success: #4672f1;
   --text: #fff;
-  --arrow: #fff;
-  --checkmark: #fff;
   --shadow: rgba(10, 22, 50, .24);
   display: flex;
   overflow: hidden;
   text-decoration: none;
   -webkit-mask-image: -webkit-radial-gradient(white, black);
-  background: var(--background);
-  border-radius: 8px;
+  border-radius: 100px;
+  border: 2px solid var(--orange-2);
   box-shadow: 0 2px 8px -1px var(--shadow);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -2279,7 +2268,7 @@ body .footer .content>div .image {
   position: relative;
   width: 60px;
   height: 60px;
-  background: var(--rectangle);
+  background: var(--orange-3);
 }
 .button-cv > div:before, .button-cv > div:after {
   content: "";
@@ -2293,14 +2282,14 @@ body .footer .content>div .image {
   left: 50%;
   height: 17px;
   margin: -9px 0 0 -1px;
-  background: var(--arrow);
+  background: var(--text);
 }
 .button-cv > div:after {
   width: 60px;
   height: 60px;
   transform-origin: 50% 0;
   border-radius: 0 0 80% 80%;
-  background: var(--success);
+  background: var(--orange-2);
   top: 0;
   left: 0;
   transform: scaleY(0);
@@ -2316,7 +2305,7 @@ body .footer .content>div .image {
   fill: none;
   z-index: 1;
   stroke-width: 2px;
-  stroke: var(--arrow);
+  stroke: var(--text);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -2365,13 +2354,13 @@ body .footer .content>div .image {
     stroke-dashoffset: 26px;
     stroke-width: 3px;
     margin: -10px 0 0 -10px;
-    stroke: var(--checkmark);
+    stroke: var(--text);
   }
   100% {
     stroke-dasharray: 26px;
     stroke-dashoffset: 0;
     margin: -10px 0 0 -10px;
-    stroke: var(--checkmark);
+    stroke: var(--text);
   }
   12% {
     opacity: 1;
@@ -5208,4 +5197,12 @@ body.exp-open .glass-stage-panel {
     .spot-pill-cut {
         font-size: 16px;
     }
+}
+
+#contact > div > div > b{
+        font-family: "Poppins";
+
+}
+#contact > div > div{
+    margin: 0;
 }

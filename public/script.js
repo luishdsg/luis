@@ -385,6 +385,7 @@ function scrollToSection(id) {
 })();
 
 // download cv
+
 document.querySelectorAll(".button-cv").forEach((button) => {
     let duration = 3000,
         svg = button.querySelector("svg"),
@@ -396,6 +397,7 @@ document.querySelectorAll(".button-cv").forEach((button) => {
             {
                 set(target, key, value) {
                     target[key] = value;
+
                     if (target.y !== null && target.smoothing !== null) {
                         svg.innerHTML = getPath(
                             target.y,
@@ -403,6 +405,7 @@ document.querySelectorAll(".button-cv").forEach((button) => {
                             null
                         );
                     }
+
                     return true;
                 },
                 get(target, key) {
@@ -440,10 +443,21 @@ document.querySelectorAll(".button-cv").forEach((button) => {
                     [8, 19],
                     [21, 6]
                 ]);
+
+                // Download do currículo
+                const link = document.createElement("a");
+                link.href = "assets/Luis_Henrique_Silva_Gomes.pdf"; // Substitua pelo caminho correto do seu arquivo PDF
+                link.download = "Luis_Henrique_Silva_Gomes.pdf";
+
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+
             }, duration / 2);
         }
     });
 });
+
 
 function getPoint(point, i, a, smoothing) {
     let cp = (current, previous, next, reverse) => {
